@@ -6,7 +6,7 @@ This is what I had to do to get this working on Ubuntu 16.04
 
 ## Get
 
-Get the Vulkan sources (I'll assume Intel)
+Get the Vulkan sources (Intel is what I'm running)
 * https://launchpad.net/~canonical-x/+archive/ubuntu/vulkan
 <pre>
 sudo apt-add-repository ppa:canonical-x/vulkan
@@ -45,7 +45,7 @@ cd bin
 
 Set DRI3
 <pre>
-cat /etc/X11/xorg.conf.d/20-intel.conf << EOF
+cat << EOF > /etc/X11/xorg.conf.d/20-intel.conf
 Section "Device"
    Identifier  "Intel Graphics"
    Driver      "intel"
