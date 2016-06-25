@@ -20,6 +20,9 @@ Already started one on the develop branch. Using a more sophisticated lighting m
 ### SSAO
 Based on the defferred shading example. Maybe go with HBAO.
 
+### Separable filter using compute
+Demonstrate the use of shared memory to do a separable filter using e.g. for a prefix sum to do something like depth of field.
+
 ### Advanced shadow mapping
 Example to show off cascaded shadow maps.
 
