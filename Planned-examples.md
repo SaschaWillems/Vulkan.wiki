@@ -8,7 +8,7 @@ Rendering a terrain using dynamic tessellation, texture arrays for textures, etc
 ### Dynamic cube mapping
 Omni directional shadows already use a dynamic cube map. The new example would use a dynamic cube map for reflections. Maybe combined with layered rendering for single pass dynamic cube maps using the geometry shader and doing a full mip map chain (refs #178).
 
-### Sparse bindings
+### Sparse texturing
 Maybe also based on a terrain that loads sparse mip maps delayed to showcase the effect.
 
 ### PBR
