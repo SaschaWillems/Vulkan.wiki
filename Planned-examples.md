@@ -1,0 +1,24 @@
+# List of planned examples
+
+This is a loose list of examples that I plan on adding to this repository. No guarantee that these will make it.
+
+### ~~Dynamic terrain tessellation~~
+Rendering a terrain using dynamic tessellation, texture arrays for textures, etc.
+
+### Dynamic cube mapping
+Omni directional shadows already use a dynamic cube map. The new example would use a dynamic cube map for reflections. Maybe combined with layered rendering for single pass dynamic cube maps using the geometry shader and doing a full mip map chain (refs #178).
+
+### Sparse bindings
+Maybe also based on a terrain that loads sparse mip maps delayed to showcase the effect.
+
+### PBR
+Already started one on the develop branch. Using a more sophisticated lighting model like Cook-Torrance and some HDR stuff.
+
+### SSAO
+Based on the defferred shading example. Maybe go with HBAO.
+
+### Advanced shadow mapping
+Example to show off cascaded shadow maps.
+
+### Additional geometry shader samples
+The normal debugging one is the most basic use case for a geometry shader. Additional demos would be nice, referenced by the dynamic cube map example.
