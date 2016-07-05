@@ -28,3 +28,6 @@ Example to show off cascaded shadow maps.
 
 ### Additional geometry shader samples
 The normal debugging one is the most basic use case for a geometry shader. Additional demos would be nice, referenced by the dynamic cube map example.
+
+### Atomics
+Maybe OIT, which is the most common (?) use case for atomics. Would need to check if fragmentStoresAndAtomics is supported.
