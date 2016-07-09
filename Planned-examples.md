@@ -26,8 +26,14 @@ Demonstrate the use of shared memory to do a separable filter using e.g. for a p
 ### Advanced shadow mapping
 Example to show off cascaded shadow maps.
 
+### Deferred shadow mapping
+Based on deferred shading, add shadows maybe with multiple lights.
+
 ### Additional geometry shader samples
 The normal debugging one is the most basic use case for a geometry shader. Additional demos would be nice, referenced by the dynamic cube map example.
 
 ### Atomics
 Maybe OIT, which is the most common (?) use case for atomics. Would need to check if fragmentStoresAndAtomics is supported.
+
+### Read back
+Maybe color picking. Some example that reads back from the framebuffer and uses that data to do something with it.
