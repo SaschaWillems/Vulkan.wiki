@@ -37,3 +37,6 @@ Maybe OIT, which is the most common (?) use case for atomics. Would need to chec
 
 ### Read back
 Maybe color picking. Some example that reads back from the framebuffer and uses that data to do something with it.
+
+### Async compute
+Because that's the latest hype and something that can be easily implemented with Vulkan. Hardest part will be finding a nice use case for a simple example.
