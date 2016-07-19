@@ -26,11 +26,11 @@ Demonstrate the use of shared memory to do a separable filter using e.g. for a p
 ### Advanced shadow mapping
 Example to show off cascaded shadow maps.
 
-### Deferred shadow mapping
+### ~~Deferred shadow mapping~~
 Based on deferred shading, add shadows maybe with multiple lights.
 
 ### Additional geometry shader samples
-The normal debugging one is the most basic use case for a geometry shader. Additional demos would be nice, referenced by the dynamic cube map example.
+The normal debugging one is the most basic use case for a geometry shader. Additional demos would be nice, referenced by the dynamic cube map example. (update: partially done with deferred shadows using gs invocations for layered rendering)
 
 ### Atomics
 Maybe OIT, which is the most common (?) use case for atomics. Would need to check if fragmentStoresAndAtomics is supported.
@@ -40,3 +40,6 @@ Maybe color picking. Some example that reads back from the framebuffer and uses 
 
 ### Async compute
 Because that's the latest hype and something that can be easily implemented with Vulkan. Hardest part will be finding a nice use case for a simple example.
+
+### GPU Skinning
+The current skinning example does most of the calculations on the CPU. An additional one that does this one the GPU would make sense. Maybe with a more complex mesh?
