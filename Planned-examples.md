@@ -6,7 +6,7 @@ This is a loose list of examples that I plan on adding to this repository. No gu
 Rendering a terrain using dynamic tessellation, texture arrays for textures, etc.
 
 ### Dynamic cube mapping
-Omni directional shadows already use a dynamic cube map. The new example would use a dynamic cube map for reflections. Maybe combined with layered rendering for single pass dynamic cube maps using the geometry shader and doing a full mip map chain (refs #178).
+Omni directional shadows already use a dynamic cube map. The new example would use a dynamic cube map for reflections. Maybe combined with layered rendering for single pass dynamic cube maps using the geometry shader and doing a full mip map chain (refs [#178](../../issues/178)).
 
 ### Indirect (multi) draw
 Instanced rendering is already there, indirect with maybe multi draw is a pretty recent (GL) feature, so an example on this rendering multiple instances of different geom (need to store in one buffer) would be a nice addition.
