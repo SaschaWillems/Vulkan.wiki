@@ -43,3 +43,6 @@ Because that's the latest hype and something that can be easily implemented with
 
 ### GPU Skinning
 The current skinning example does most of the calculations on the CPU. An additional one that does this one the GPU would make sense. Maybe with a more complex mesh?
+
+### Memory allocation
+Demonstrating a custom block (heap) allocator that allocates in large chunks rather than the small separate allocations done by the other examples (which is not the best way to allocate in Vulkan). Maybe also use the custom allocation callbacks.
