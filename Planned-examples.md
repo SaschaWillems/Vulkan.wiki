@@ -46,3 +46,6 @@ The current skinning example does most of the calculations on the CPU. An additi
 
 ### Memory allocation
 Demonstrating a custom block (heap) allocator that allocates in large chunks rather than the small separate allocations done by the other examples (which is not the best way to allocate in Vulkan). Maybe also use the custom allocation callbacks.
+
+### Voxelization
+As a base for stuff like GI. No native conservative rasterization support in Vulkan (yet), so maybe with GS?
