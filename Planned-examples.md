@@ -49,3 +49,6 @@ Demonstrating a custom block (heap) allocator that allocates in large chunks rat
 
 ### Voxelization
 As a base for stuff like GI. No native conservative rasterization support in Vulkan (yet), so maybe with GS?
+
+### Run time mip chain generation
+Instead of loading offline generated mip maps, show how to generate a complete mip chain at runtime. Including multiple samplers to show off the difference.
