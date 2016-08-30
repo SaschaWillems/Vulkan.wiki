@@ -50,5 +50,10 @@ Demonstrating a custom block (heap) allocator that allocates in large chunks rat
 ### Voxelization
 As a base for stuff like GI. No native conservative rasterization support in Vulkan (yet), so maybe with GS?
 
-### Run time mip chain generation
+### ~~Run time mip chain generation~~
 Instead of loading offline generated mip maps, show how to generate a complete mip chain at runtime. Including multiple samplers to show off the difference.
+
+### SPIR-V specialization
+Specialization constants can be used to change the behavior of a shader without having to change the shader itself and can be used to generate multiple pipelines from one shader with different branches that are determined by specialization constants.
+
+Simple example that uses these for generating multiple pipelines from one "uber" shader.
