@@ -17,7 +17,7 @@ Maybe also based on a terrain that loads sparse mip maps delayed to showcase the
 ### PBR
 Already started one on the develop branch. Using a more sophisticated lighting model like Cook-Torrance and some HDR stuff.
 
-### SSAO
+### ~~SSAO~~
 Based on the defferred shading example. Maybe go with HBAO.
 
 ### Separable filter using compute
