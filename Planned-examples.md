@@ -20,7 +20,7 @@ Already started one on the develop branch. Using a more sophisticated lighting m
 ### ~~SSAO~~
 Based on the defferred shading example. Maybe go with HBAO.
 
-### Separable filter using compute
+### ~~Separable filter using compute~~
 Demonstrate the use of shared memory to do a separable filter using e.g. for a prefix sum to do something like depth of field.
 
 ### Advanced shadow mapping
@@ -53,7 +53,7 @@ As a base for stuff like GI. No native conservative rasterization support in Vul
 ### ~~Run time mip chain generation~~
 Instead of loading offline generated mip maps, show how to generate a complete mip chain at runtime. Including multiple samplers to show off the difference.
 
-### SPIR-V specialization
+### ~~SPIR-V specialization~~
 Specialization constants can be used to change the behavior of a shader without having to change the shader itself and can be used to generate multiple pipelines from one shader with different branches that are determined by specialization constants.
 
 Simple example that uses these for generating multiple pipelines from one "uber" shader.
