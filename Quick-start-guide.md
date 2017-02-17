@@ -3,11 +3,9 @@
 ## Ubuntu
 Tested on Ubuntu 16.04
 
-### Install the driver
+### Install the Vulkan driver
 Install the Vulkan driver for Intel graphics cards (https://launchpad.net/~canonical-x/+archive/ubuntu/vulkan)
 ```
-sudo apt-add-repository ppa:canonical-x/vulkan
-sudo apt update
 sudo apt install vulkan-utils mesa-vulkan-drivers
 ```
 
