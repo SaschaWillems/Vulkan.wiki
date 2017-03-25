@@ -14,7 +14,7 @@ Instanced rendering is already there, indirect with maybe multi draw is a pretty
 ### Sparse texturing
 Maybe also based on a terrain that loads sparse mip maps delayed to showcase the effect.
 
-### PBR
+### ~~PBR~~
 Already started one on the develop branch. Using a more sophisticated lighting model like Cook-Torrance and some HDR stuff.
 
 ### ~~SSAO~~
