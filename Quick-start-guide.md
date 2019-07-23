@@ -46,7 +46,17 @@ make
 ```
 ./bin/triangle
 ```
-Due to most of the example programs will try to load the asset with path `./../data/...`.
+Due to most of the example programs will try to load the asset with path `./../data/...` (provided the current directory you're executing this command is `Vulkan/build` right after you successfully built with cmake in previous step).
+
+If you see the similar output as following
+
+```
+The file may be part of the additional asset pack.
+
+Run "download_assets.py" in the repository root to download the latest version.
+```
+
+This means such example program lacks of required assets to work with it. Follow such instruction to download asset before running it again.
 
 # Troubleshooting
 
