@@ -44,9 +44,9 @@ make
 
 ## Run
 ```
-cd bin
-./triangle
+./bin/triangle
 ```
+Due to most of the example programs will try to load the asset with path `./../data/...`.
 
 # Troubleshooting
 
